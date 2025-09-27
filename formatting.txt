@@ -1,0 +1,4 @@
+gray (#999999)
+yellow (#ffff99)
+
+on export: 300 zoom
